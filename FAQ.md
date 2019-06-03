@@ -20,4 +20,5 @@
 **A:** I haven't tested this on any IPv6 machine. But probably yes. Because both shadowsocks-libev and cloak support IPv6.
 ***
 **Q:** Is it safe to publish shadowsocks server?
+
 **A:** Probably no. Government can block your IP Address by digging it from `ss://` link. But it must be safe for private usage. Because to DPI, it looks like HTTPS traffic.
