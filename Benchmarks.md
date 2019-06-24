@@ -1,4 +1,4 @@
-Tested with [iperf3](https://iperf.fr)
+Tested with [iperf3](https://iperf.fr). Cipher is `aes-128-gcm`
 
 ### Client server:
 Location: Germany
