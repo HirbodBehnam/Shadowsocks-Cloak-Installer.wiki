@@ -1,3 +1,5 @@
+# This FAQ applies to Cloak V1 and not cloak v2.
+
 **Q:** I don't want Cloak plugin!
 
 **A:** Use [this](https://github.com/teddysun/shadowsocks_install/tree/master) script.
